@@ -1,0 +1,17 @@
+# Dependency folders
+node_modules/
+.pnpm-store/
+
+# Next.js build output
+.next/
+out/
+dist/
+
+# Env files
+.env
+.env.local
+.env.production
+
+# OS + Editor files
+.DS_Store
+*.log
